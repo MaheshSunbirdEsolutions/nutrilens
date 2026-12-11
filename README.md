@@ -1,6 +1,6 @@
 # NutriLens: food and nutrient tracker (PWA)
 
-You take a photo of a meal (or describe it). An AI vision model lists each food with an estimated portion in grams, plus 19 nutrients: calories, protein, carbs, fat, fibre, saturated fat, sugars, sodium, cholesterol, calcium, iron, potassium, magnesium, zinc and vitamins A, C, D, B12 and folate. You can correct names and grams before saving. The app then tracks the day against your targets.
+You take  a photo of a meal (or describe it). An AI vision model lists each food with an estimated portion in grams, plus 19 nutrients: calories, protein, carbs, fat, fibre, saturated fat, sugars, sodium, cholesterol, calcium, iron, potassium, magnesium, zinc and vitamins A, C, D, B12 and folate. You can correct names and grams before saving. The app then tracks the day against your targets.
 
 ## Files
 - `index.html`: the whole app (HTML, CSS and JS in one file, with no build step)
